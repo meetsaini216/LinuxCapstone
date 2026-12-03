@@ -1,0 +1,31 @@
+HEALTH REPORT - Thu Dec  3 10:47:12 IST 2026
+===== SYSTEM INFORMATION =====
+Hostname   : vm
+OS         : Ubuntu 24.04.5 LTS
+Kernel     : 6.18.44-fc-v1157
+Uptime     : up 1 minute
+CPU Cores  : 2
+Total RAM  : 7.8Gi
+Logged User: root
+2026-12-03 10:47:12 [INFO] System info report generated
+===== DISK USAGE MONITOR (threshold 80%) =====
+/                       29% used of   252G  -> OK
+2026-12-03 10:47:12 [ALERT] Disk /opt/claude-code at 94% (above 80%)
+/opt/env-runner         68% used of    49M  -> OK
+/mnt/attach/outputs      0% used of   1.0P  -> OK
+2026-12-03 10:47:12 [INFO] Disk check completed
+===== CPU & MEMORY MONITOR =====
+Load average : 0.03 (2 cores) -> CPU ~ 2%
+Memory used  : 5%
+2026-12-03 10:47:12 [INFO] CPU OK: 2%
+2026-12-03 10:47:12 [INFO] Memory OK: 5%
+--- Top 5 processes by memory ---
+  PID USER     %CPU %MEM COMMAND
+  223 root      1.7  2.4 claude
+  108 root      0.0  0.4 environment-man
+   97 root      0.0  0.3 rclone-filestor
+    1 root      0.2  0.0 process_api
+  847 root      0.0  0.0 ps
+===== SERVICE STATUS =====
+2026-12-03 10:47:12 [WARN] Service cron is NOT running
+2026-12-03 10:47:12 [WARN] Service ssh is NOT running

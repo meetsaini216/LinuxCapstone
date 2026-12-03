@@ -1,0 +1,19 @@
+2026-12-03 10:47:11 [INFO] System info report generated
+2026-12-03 10:47:11 [ALERT] Disk /opt/claude-code at 94% (above 80%)
+2026-12-03 10:47:11 [INFO] Disk check completed
+2026-12-03 10:47:11 [INFO] CPU OK: 2%
+2026-12-03 10:47:11 [INFO] Memory OK: 5%
+2026-12-03 10:47:11 [WARN] Service cron is NOT running
+2026-12-03 10:47:11 [WARN] Service ssh is NOT running
+2026-12-03 10:47:11 [INFO] User testuser1 created
+2026-12-03 10:47:11 [INFO] User testuser1 deleted
+2026-12-03 10:47:12 [INFO] Removed 3 old log file(s)
+2026-12-03 10:47:12 [INFO] Backup created: backup_sample_data_20261203_104712.tar.gz (4.0K)
+2026-12-03 10:47:12 [INFO] System info report generated
+2026-12-03 10:47:12 [ALERT] Disk /opt/claude-code at 94% (above 80%)
+2026-12-03 10:47:12 [INFO] Disk check completed
+2026-12-03 10:47:12 [INFO] CPU OK: 2%
+2026-12-03 10:47:12 [INFO] Memory OK: 5%
+2026-12-03 10:47:12 [WARN] Service cron is NOT running
+2026-12-03 10:47:12 [WARN] Service ssh is NOT running
+2026-12-03 10:47:12 [INFO] Health report saved: health_report_20261203_1047.txt
